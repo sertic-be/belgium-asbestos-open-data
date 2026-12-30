@@ -1,0 +1,75 @@
+{
+  "name": "Belgium Asbestos Survey, Removal, Municipal Waste & Regulatory Benchmarks (2027)",
+  "version": "2027.1.0",
+  "publishedAt": "2026-12-29",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": {
+    "name": "Sertic",
+    "legalEntity": "Hebora",
+    "vatId": "BE0801683521",
+    "url": "https://www.sertic.be",
+    "email": "info@sertic.be"
+  },
+  "canonicalPage": "https://www.sertic.be/actualites/barometre-prix-amiante-belgique-2027",
+  "datapackage": "https://www.sertic.be/data/datapackage.json",
+  "spatialCoverage": ["Belgium", "Flanders", "Brussels-Capital Region", "Wallonia"],
+  "temporalCoverage": "2025-02-03/2040-01-01",
+  "currency": "EUR",
+  "inventoryBenchmarksInclVat21": [
+    { "code": "studio_under_60m2", "areaM2": "< 60", "priceEur": 429, "includedSamples": 1 },
+    { "code": "under_120m2", "areaM2": "< 120", "priceEur": 475, "includedSamples": 1 },
+    { "code": "from_120_to_250m2", "areaM2": "120 to 250", "priceEur": 550, "includedSamples": 1 },
+    { "code": "from_251_to_450m2", "areaM2": "251 to 450", "priceEur": 650, "includedSamples": 1 },
+    { "code": "additional_group6_sample", "areaM2": null, "priceEur": 69, "includedSamples": 1 }
+  ],
+  "statutoryFees": {
+    "ovamAsbestattestEur": 59,
+    "ovamEffectiveSince": "2025-02-03",
+    "flandersGarageBoxExemptUnderM2": 20
+  },
+  "removalBenchmarksExclVat": {
+    "roofOrUnderRoofIntactPerM2Eur": 30,
+    "asbestosCementPanelsPerM2Eur": 50,
+    "vinylFlooringExclContainmentPerM2Eur": 57.5,
+    "pipeLaggingGloveBagPerLinearMEur": 137.5,
+    "licensedWasteCollectionPerM3Eur": 175,
+    "minimumInterventionEur": 750,
+    "reducedVatPercentPrivateHomeOver10Years": 6
+  },
+  "grants2027": {
+    "mijnVerbouwPremieBonusPerM2Eur": 8,
+    "mijnVerbouwPremieEligibleSince20260301": ["income_category_3", "income_category_4", "social_housing"],
+    "fluviusNonHeatedSolarGrantPerM2Eur": 12,
+    "fluviusValidUntil": "2029-12-31"
+  },
+  "intercommunales": [
+    { "code": "igean", "name": "IGEAN", "region": "Flanders", "cities": ["Antwerp", "Schoten", "Brasschaat", "Kapellen"], "doorstepBagEur": 30, "doorstepContainerEur": 170, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "ivago", "name": "IVAGO", "region": "Flanders", "cities": ["Ghent", "Destelbergen"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Check current municipal bag quota" },
+    { "code": "ivbo", "name": "IVBO", "region": "Flanders", "cities": ["Bruges", "Beernem", "Damme", "Oostkamp"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Doorstep budget exhausted except Damme" },
+    { "code": "ecowerf", "name": "EcoWerf", "region": "Flanders", "cities": ["Leuven", "Tienen", "Aarschot", "Diest"], "doorstepBagEur": 40, "doorstepContainerEur": 170, "acceptsAtPark": true, "note": "Bag fee updated 2026-03-01; 200 kg/year free at park" },
+    { "code": "ivarem", "name": "IVAREM", "region": "Flanders", "cities": ["Mechelen", "Lier", "Bornem", "Willebroek"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "imog", "name": "IMOG", "region": "Flanders", "cities": ["Kortrijk", "Waregem", "Harelbeke", "Zwevegem"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "limburg_net", "name": "Limburg.net", "region": "Flanders", "cities": ["Hasselt", "Genk", "Sint-Truiden", "Lommel"], "doorstepBagEur": 30, "doorstepContainerEur": 170, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "miwa", "name": "MIWA", "region": "Flanders", "cities": ["Sint-Niklaas", "Temse", "Stekene", "Sint-Gillis-Waas"], "doorstepBagEur": 30, "doorstepContainerEur": 170, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "mirom", "name": "MIROM", "region": "Flanders", "cities": ["Roeselare", "Izegem", "Lichtervelde", "Moorslede"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Active OVAM scheme 2027" },
+    { "code": "bruxelles_proprete", "name": "Bruxelles-Propreté / Net Brussel (ARP-GAN)", "region": "Brussels-Capital Region", "cities": ["Brussels (19 municipalities)"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": false, "note": "Total ban at public Recyparks (0 kg); licensed CED0001 collector mandatory" },
+    { "code": "tibi", "name": "Tibi", "region": "Wallonia", "cities": ["Charleroi", "Châtelet", "Courcelles", "Fleurus"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "0.5 m3/year at equipped recyparcs" },
+    { "code": "intradel", "name": "Intradel", "region": "Wallonia", "cities": ["Liège", "Seraing", "Herstal", "Verviers"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "Equipped recyparcs only" },
+    { "code": "bep", "name": "BEP Environnement", "region": "Wallonia", "cities": ["Namur", "Gembloux", "Dinant", "Ciney"], "doorstepBagEur": null, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "0.5 m3/year at equipped recyparcs" },
+    { "code": "hygea", "name": "Hygea", "region": "Wallonia", "cities": ["Mons", "La Louvière", "Soignies", "Binche"], "doorstepBagEur": 20, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "120 L bags 20 EUR, PPE kit 15 EUR, max 10 bags/year" },
+    { "code": "in_bw", "name": "in BW", "region": "Wallonia", "cities": ["Wavre", "Nivelles", "Waterloo", "Ottignies-LLN"], "doorstepBagEur": 4, "doorstepContainerEur": null, "acceptsAtPark": true, "note": "100 L bags 4 EUR at equipped recyparcs" }
+  ],
+  "legalMilestones": [
+    { "date": "2025-02-03", "scope": "Flanders", "rule": "Statutory OVAM asbestattest retribution indexed to 59 EUR per certificate (standalone garages under 20 m2 exempt)" },
+    { "date": "2025-12-22", "scope": "Belgium (federal)", "rule": "Royal Decree 19 Dec 2025 strengthening FPS Employment pre-work survey and worker protection rules" },
+    { "date": "2026-03-01", "scope": "Flanders", "rule": "Mijn VerbouwPremie asbestos bonus restricted to income categories 3 and 4 and social landlords" },
+    { "date": "2026-12-31", "scope": "Flanders (VME)", "rule": "Deadline for mandatory common-parts (GD) asbestattest for pre-2001 co-ownerships" },
+    { "date": "2027-01-01", "scope": "Flanders (VME)", "rule": "VME common-parts asbestattest active alongside private-unit certificate for apartment sales" },
+    { "date": "2027-12-21", "scope": "Belgium (federal)", "rule": "Electron microscopy mandatory for covered occupational asbestos air measurements" },
+    { "date": "2029-12-21", "scope": "Belgium (federal)", "rule": "Occupational airborne asbestos limit lowered from 0.01 to 0.002 fibre/cm3" },
+    { "date": "2029-12-31", "scope": "Flanders", "rule": "Closing date for signing quotes eligible for the 12 EUR/m2 Fluvius solar-asbestos grant" },
+    { "date": "2032-01-01", "scope": "Flanders", "rule": "Every pre-2001 building owner in Flanders must hold an asbestattest regardless of sale" },
+    { "date": "2034-01-01", "scope": "Flanders", "rule": "Priority removal target for non-bonded asbestos and exterior asbestos-cement roofs and facades" },
+    { "date": "2040-01-01", "scope": "Flanders", "rule": "Target for all remaining high-risk asbestos applications to reach asbestveilig status" }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "profile": "tabular-data-package",
+  "name": "sertic-belgium-asbestos-open-dataset-2027",
+  "title": "Belgium Asbestos Survey, Removal, Municipal Waste & Regulatory Benchmarks (2027)",
+  "description": "Structured open benchmark dataset for Belgium (Flanders, Brussels-Capital Region, Wallonia) covering 2027 asbestos survey and OVAM asbestattest scales, accredited lab sampling, professional removal rates, regional grants (Mijn VerbouwPremie, Fluvius, 6% VAT), 15 municipal waste operators (intercommunales), and federal/regional legal deadlines from 2025 to 2040.",
+  "version": "2027.1.0",
+  "homepage": "https://www.sertic.be/actualites/barometre-prix-amiante-belgique-2027",
+  "created": "2026-12-29",
+  "keywords": [
+    "asbestos",
+    "Belgium",
+    "asbestattest",
+    "OVAM",
+    "VME 2027",
+    "asbestos removal prices",
+    "intercommunales",
+    "SPF Emploi",
+    "Flanders",
+    "Brussels",
+    "Wallonia"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Sertic (Hebora, BE0801683521)",
+      "role": "publisher",
+      "path": "https://www.sertic.be",
+      "email": "info@sertic.be"
+    }
+  ],
+  "resources": [
+    {
+      "name": "benchmarks-2027",
+      "title": "Belgium Asbestos Survey, Removal & Grant Benchmarks (2027)",
+      "path": "sertic-belgium-asbestos-benchmarks-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "category", "type": "string", "description": "Benchmark domain (inventory, statutory_fee, pre_work_survey, removal, grant, municipal_waste)" },
+          { "name": "item_code", "type": "string", "description": "Stable machine-readable identifier" },
+          { "name": "item_label_en", "type": "string", "description": "English description" },
+          { "name": "item_label_fr", "type": "string", "description": "French description" },
+          { "name": "item_label_nl", "type": "string", "description": "Dutch description" },
+          { "name": "region", "type": "string", "description": "Geographic scope (Belgium or Flanders)" },
+          { "name": "price_eur", "type": "number", "description": "Amount in EUR" },
+          { "name": "vat_status", "type": "string", "description": "VAT or grant status (incl_vat_21, excl_vat, exempt_statutory_fee, grant_eur)" },
+          { "name": "unit", "type": "string", "description": "Pricing unit (per_assignment, per_sample, per_certificate, per_m2, per_linear_m, per_m3, per_job, per_bag, per_container)" },
+          { "name": "effective_date", "type": "date", "description": "ISO date when tariff or rule took effect" },
+          { "name": "authority_or_source", "type": "string", "description": "Authoritative source or benchmark publisher" },
+          { "name": "source_url", "type": "string", "format": "uri", "description": "Canonical reference URL" }
+        ]
+      }
+    },
+    {
+      "name": "intercommunales-2027",
+      "title": "15 Belgian Municipal Waste Operators (Intercommunales) Asbestos Disposal Rules (2027)",
+      "path": "sertic-belgium-asbestos-intercommunales-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "operator_code", "type": "string", "description": "Normalized operator identifier" },
+          { "name": "operator_name", "type": "string", "description": "Official Belgian municipal waste operator name" },
+          { "name": "region", "type": "string", "description": "Belgian region (Flanders, Brussels-Capital Region, Wallonia)" },
+          { "name": "main_cities", "type": "string", "description": "Major cities covered" },
+          { "name": "doorstep_bag_eur", "type": "number", "description": "Subsidised bag fee in EUR when published" },
+          { "name": "doorstep_container_eur", "type": "number", "description": "Subsidised container fee in EUR when published" },
+          { "name": "recycling_park_rule_en", "type": "string", "description": "English summary of recycling park and pickup rules" },
+          { "name": "recycling_park_rule_fr", "type": "string", "description": "French summary of recycling park and pickup rules" },
+          { "name": "recycling_park_rule_nl", "type": "string", "description": "Dutch summary of recycling park and pickup rules" },
+          { "name": "accepts_asbestos_at_park", "type": "boolean", "description": "Whether households may drop off wrapped bonded asbestos at equipped parks" },
+          { "name": "effective_note", "type": "string", "description": "2026-2027 operational status note" },
+          { "name": "sertic_reference_url", "type": "string", "format": "uri", "description": "Corresponding Sertic regional or city page" }
+        ]
+      }
+    },
+    {
+      "name": "legal-milestones-2025-2040",
+      "title": "Belgium Federal & Regional Asbestos Legal Milestones (2025 to 2040)",
+      "path": "sertic-belgium-asbestos-milestones-2025-2040.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "effective_date", "type": "date", "description": "Milestone date (YYYY-MM-DD)" },
+          { "name": "scope", "type": "string", "description": "Jurisdiction (Belgium federal, Flanders, Flanders VME)" },
+          { "name": "authority", "type": "string", "description": "Competent public authority (OVAM, FPS Employment, Fluvius)" },
+          { "name": "target_audience", "type": "string", "description": "Affected stakeholders" },
+          { "name": "rule_en", "type": "string", "description": "English summary of legal obligation" },
+          { "name": "rule_fr", "type": "string", "description": "French summary of legal obligation" },
+          { "name": "rule_nl", "type": "string", "description": "Dutch summary of legal obligation" },
+          { "name": "sanction_or_impact", "type": "string", "description": "Practical enforcement or financial consequence" },
+          { "name": "official_source_url", "type": "string", "format": "uri", "description": "Official Belgian government URL" }
+        ]
+      }
+    },
+    {
+      "name": "benchmarks-json-2027",
+      "title": "Unified Belgium Asbestos Benchmarks JSON (2027)",
+      "path": "sertic-belgium-asbestos-benchmarks-2027.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    }
+  ]
+}
